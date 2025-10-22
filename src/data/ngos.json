@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Teach for India",
+    "category": "Education",
+    "description": "Improving quality education for children across India.",
+    "contact": "info@teachforindia.org",
+    "donationLink": "https://www.teachforindia.org/donate"
+  },
+  {
+    "name": "Akshaya Patra Foundation",
+    "category": "Education",
+    "description": "Provides mid-day meals to school children to support education and nutrition.",
+    "contact": "info@akshayapatra.org",
+    "donationLink": "https://www.akshayapatra.org/onlinedonations"
+  },
+  {
+    "name": "Smile Foundation",
+    "category": "Education",
+    "description": "Focuses on children’s education, healthcare, and women empowerment.",
+    "contact": "donations@smilefoundationindia.org",
+    "donationLink": "https://www.smilefoundationindia.org/donate/"
+  },
+  {
+    "name": "Goonj",
+    "category": "Health",
+    "description": "Focuses on clothing, sanitation, and rural development.",
+    "contact": "mail@goonj.org",
+    "donationLink": "https://goonj.org/donate/"
+  },
+  {
+    "name": "HelpAge India",
+    "category": "Health",
+    "description": "Supports elderly people with healthcare and dignity in old age.",
+    "contact": "headoffice@helpageindia.org",
+    "donationLink": "https://www.helpageindia.org/donate/"
+  },
+  {
+    "name": "CRY (Child Rights and You)",
+    "category": "Health",
+    "description": "Ensures children have access to healthcare, nutrition, and education.",
+    "contact": "support@cry.org",
+    "donationLink": "https://www.cry.org/donate/"
+  },
+  {
+    "name": "WWF India",
+    "category": "Environment",
+    "description": "Working for wildlife conservation and sustainable ecosystems.",
+    "contact": "contact@wwfindia.net",
+    "donationLink": "https://www.wwfindia.org/donate"
+  },
+  {
+    "name": "Greenpeace India",
+    "category": "Environment",
+    "description": "Advocates for clean energy, forests, and environmental sustainability.",
+    "contact": "support@greenpeace.org",
+    "donationLink": "https://www.greenpeace.org/india/en/donate/"
+  },
+  {
+    "name": "Robin Hood Army",
+    "category": "Community",
+    "description": "Redistributes surplus food to the less fortunate across Indian cities.",
+    "contact": "contact@robinhoodarmy.com",
+    "donationLink": "https://robinhoodarmy.com/"
+  },
+  {
+    "name": "PETA India",
+    "category": "Animal Welfare",
+    "description": "Works for the ethical treatment of animals through awareness and action.",
+    "contact": "info@petaindia.org",
+    "donationLink": "https://www.petaindia.com/donate/"
+  }
+]
